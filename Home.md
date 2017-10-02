@@ -3,11 +3,12 @@ Welcome to the fishutils wiki!
 ## Usage example
 This example uses the `-d/--dry-run` argument to avoid changing files when experimenting with the tool. Drop this argument to apply the changes to the files of your Stockfish repository.
 
-1. Let's say your SPSA tuning session finished with the following results. Copy these results to the clipboard.
+1. Let's say your SPSA tuning session finished with the following results:
 ```
 param: mLever[4], best: 27.00, start: 17.00, min: -100.00, max: 200.00, c 41.714131, a 223.069148
 param: eLever[4], best: 17.99, start: 16.00, min: -100.00, max: 200.00, c 41.714131, a 223.069148
 ```
+Copy these results to the clipboard.
 
 2. Assuming your Stockfish source directory (**not** the repositories main directory, but the subdirectory containing the .h/.cpp files) is `~/Stockfish/src`, run `python fishutils.py -s ~/Stockfish/src -d`. It should print:
 ```
